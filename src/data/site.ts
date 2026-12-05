@@ -23,6 +23,11 @@ export const WHATSAPP_LABEL = "(22) 99762-4631"
 export const TELEPHONE = "+5522997624631"
 export const EMAIL = "hub@versavisual.com.br"
 
+export const LEGAL_NAV = [
+  { label: "Política de Privacidade", to: "/politica-de-privacidade" },
+  { label: "Termos de Uso", to: "/termos-de-uso" },
+] as const
+
 export type NavItem = {
   label: string
   to: string

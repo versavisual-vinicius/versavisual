@@ -39,6 +39,24 @@
     "image": "/images/foto-a-producao-nao-falha.webp",
     "robots": "index, follow, max-image-preview:large"
   },
+  "/politica-de-privacidade": {
+    "title": "Política de Privacidade | VERSAVISUAL",
+    "description": "Saiba como a VersaVisual trata dados pessoais no site e como exercer seus direitos previstos na LGPD.",
+    "canonicalPath": "/politica-de-privacidade",
+    "schemaType": "WebPage",
+    "ogType": "website",
+    "image": "/images/foto-a-producao-nao-falha.webp",
+    "robots": "index, follow, max-image-preview:large"
+  },
+  "/termos-de-uso": {
+    "title": "Termos de Uso | VERSAVISUAL",
+    "description": "Consulte as condições de navegação, uso do portfólio e solicitação de propostas no site da VersaVisual.",
+    "canonicalPath": "/termos-de-uso",
+    "schemaType": "WebPage",
+    "ogType": "website",
+    "image": "/images/foto-a-producao-nao-falha.webp",
+    "robots": "index, follow, max-image-preview:large"
+  },
   "/404": {
     "title": "Página Não Encontrada | VERSAVISUAL",
     "description": "A página que você está procurando não existe ou foi movida. Explore nosso portfólio de fotografia, vídeo e direção visual.",

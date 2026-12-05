@@ -8,7 +8,7 @@
  * - 2. Router & Slug Adversarial Fuzzing (Special characters, accents, uppercase, trailing slashes, unknown aliases, nulls)
  * - 3. Deep Contract & Accessibility Audit of all 8 Segments & 20 Portfolio Cases (Local assets existence, alt-text, schema completeness)
  * - 4. Image Aspect Ratio Math & Layout Stress Testing (16/11, 3/4, 4/5, 16/10, 16/9, 4/3, img helper fuzzing)
- * - 5. Production Build Output & 43 Dist HTML Files Exhaustive Integrity Verification (Doctype, root mount, assets, fonts, size)
+ * - 5. Production Build Output & 49 Dist HTML Files Exhaustive Integrity Verification (Doctype, root mount, assets, fonts, size)
  */
 
 import * as fs from "node:fs"
@@ -697,8 +697,8 @@ export async function runTier5AdversarialHardeningTests() {
   // =========================================================================
   // SUITE 5: PRODUCTION BUILD OUTPUT & 43 DIST HTML FILES INTEGRITY
   // =========================================================================
-  await describe("Tier 5.5: Production Build Output & 43 Dist HTML Integrity", () => {
-    test("T5.5.1: Exactly 43 HTML files are emitted in dist/ corresponding to all site routes", () => {
+  await describe("Tier 5.5: Production Build Output & 49 Dist HTML Integrity", () => {
+    test("T5.5.1: Exactly 49 HTML files are emitted in dist/ corresponding to all site routes", () => {
       const distDir = path.join(PROJECT_ROOT, "dist")
       expect(fs.existsSync(distDir)).toBe(true)
 
@@ -720,10 +720,10 @@ export async function runTier5AdversarialHardeningTests() {
       const allRouteHtmlFiles = getHtmlFiles(distDir).filter(
         (f) => !f.includes("image-review.html"),
       )
-      expect(allRouteHtmlFiles.length).toBe(47)
+      expect(allRouteHtmlFiles.length).toBe(49)
     })
 
-    test("T5.5.2: Every one of the 43 HTML files satisfies strict structural integrity", () => {
+    test("T5.5.2: Every one of the 49 HTML files satisfies strict structural integrity", () => {
       const distDir = path.join(PROJECT_ROOT, "dist")
 
       function checkDir(dir: string) {

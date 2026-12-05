@@ -4,12 +4,14 @@ import { BrowserRouter, Routes, Route } from "react-router-dom"
 import Header from "./components/Header"
 import ScrollToTop from "./components/ScrollToTop"
 import Home from "./pages/Home"
+import { LEGAL_NAV } from "./data/site"
 
 const Portfolio = lazy(() => import("./pages/Portfolio"))
 const SegmentPage = lazy(() => import("./pages/SegmentPage"))
 const CaseStudy = lazy(() => import("./pages/CaseStudy"))
 const Diagnostico = lazy(() => import("./pages/Diagnostico"))
 const About = lazy(() => import("./pages/About"))
+const LegalPage = lazy(() => import("./pages/LegalPage"))
 const NotFound = lazy(() => import("./pages/NotFound"))
 const Footer = lazy(() => import("./components/Footer"))
 const WhatsAppFloat = lazy(() => import("./components/WhatsAppFloat"))
@@ -35,6 +37,14 @@ export default function App() {
             />
             <Route path="/portfolio/:caseSlug" element={<CaseStudy />} />
             <Route path="/diagnostico-visual" element={<Diagnostico />} />
+            <Route
+              path={LEGAL_NAV[0].to}
+              element={<LegalPage document={0} />}
+            />
+            <Route
+              path={LEGAL_NAV[1].to}
+              element={<LegalPage document={1} />}
+            />
             <Route path="/segmentos/:slug" element={<SegmentPage />} />
             <Route path="/:slug" element={<SegmentPage />} />
             <Route path="/404" element={<NotFound />} />

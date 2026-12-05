@@ -232,6 +232,16 @@ export function buildRouteJsonLd(route, meta) {
     ]
   }
 
+  if (meta.schemaType === "WebPage") {
+    return [{
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      name: meta.title,
+      description: meta.description,
+      url: absoluteUrl(cleanPath),
+    }]
+  }
+
   // Segment route (e.g. /ativacoes-eventos)
   if (!cleanPath.startsWith("/portfolio/")) {
     const schemas = [

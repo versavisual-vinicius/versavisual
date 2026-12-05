@@ -1,7 +1,7 @@
 import { useState } from "react"
 import { Link } from "react-router-dom"
 import { useSeo, breadcrumb, SITE_URL } from "../lib/seo"
-import { SEGMENT_NAV, WHATSAPP, WHATSAPP_LABEL } from "../data/site"
+import { LEGAL_NAV, SEGMENT_NAV, WHATSAPP, WHATSAPP_LABEL } from "../data/site"
 import { img, PHOTOS } from "../lib/images"
 
 const PROJECT_TYPES = [
@@ -664,7 +664,15 @@ export default function Diagnostico() {
                 <span>🔒</span> Proteção de Dados & Privacidade (LGPD)
               </p>
               <p>
-                Os dados fornecidos neste formulário são coletados exclusivamente para fins de análise técnica, elaboração da proposta e comunicação direta com a equipe VERSAVISUAL, em estrito cumprimento à Lei Geral de Proteção de Dados (Lei nº 13.709/2018). Não compartilhamos suas informações com terceiros. Você pode solicitar a atualização ou exclusão dos seus dados a qualquer momento enviando uma mensagem para <a href="mailto:hub@versavisual.com.br" className="underline font-medium text-teal hover:text-teal-400">hub@versavisual.com.br</a>.
+                Usamos os dados do formulário para avaliar seu projeto, preparar
+                a proposta e entrar em contato. Consulte a{" "}
+                <Link
+                  to={LEGAL_NAV[0].to}
+                  className="font-medium text-teal underline hover:text-teal-400"
+                >
+                  Política de Privacidade
+                </Link>{" "}
+                para saber como seus dados são tratados e como exercer seus direitos.
               </p>
             </div>
           </form>
